@@ -1,0 +1,6 @@
+package aud4.bank;
+
+public enum AccountType {
+    INTEREST,
+    NON_INTEREST
+}
